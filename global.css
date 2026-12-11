@@ -1,0 +1,28 @@
+:root{
+    --color1: #73ff00;
+    --primary-color: rgb(22, 19, 17);
+    --secundary-color: #44360f;
+    --terciary-color: #4689ad;
+    --gradient-color: linear-gradient(to right, #e4f9ff, #e3ffff, #e3f7ff);
+    --subtitleBlog-color: rgb(35, 55, 79);
+    --subSubtitleBlog-color: rgb(35, 55, 79);
+
+    --text-size: clamp(16px, 2vw, 18px);
+    --title-hero-size: clamp(40px, 10vw, 64px);
+    --title-size: 36px;
+}
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html{
+    scroll-behavior: smooth;
+    font-family: "Montserrat", sans-serif;
+}
+
+body{
+    background-color: #cdcdcd;
+}

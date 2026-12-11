@@ -1,0 +1,30 @@
+
+.titleSection{
+    width: 100%;
+    display: flex;
+    align-items: start;
+    justify-content: start;
+    flex-direction: column;
+    max-width: 1200px;
+    margin-bottom: 20px;
+}
+.titleSection-title{
+    font-size: var(--title-size);
+    color: black;
+    background-clip: text;
+    width: 100%;
+    padding-bottom: 12px;
+}
+
+.titleSection-desc{
+    color: rgb(253, 253, 254);
+    font-size: var(--text-size);
+    text-align: center;
+    margin-top: 8px;
+}
+
+@media(max-width: 768px){
+    .titleSection-desc{
+        font-size: 1.1rem;
+    }
+}
