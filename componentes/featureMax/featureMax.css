@@ -12,9 +12,11 @@
 
 .featureMax-img {
     width: 100%;
+    max-width: 550px;
     object-fit: cover;
     border-radius: 20px;
     box-shadow: 20px 20px 60px rgba(0,0,0,0.05);
+    height: 550px;
 }
 
 .img-badge {
@@ -28,20 +30,8 @@
     font-weight: bold;
 }
 
-.featureMax-title {
-    font-size: calc(var(--text-size) - 2px);
-    background-color: rgb(31, 0, 80);
-    padding: 10px 16px;
-    text-transform: uppercase;
-    border-radius: 24px;
-    width: fit-content;
-    color: rgb(255, 254, 254);
-    margin: 15px 0 5px;
-    line-height: 1.2;
-}
-
 .featureMax-subtitle {
-    font-size: calc(var(--title-size) - 10px);
+    font-size: 1.5rem;
     background: black;
     background-clip: text;
     color: transparent;
@@ -50,7 +40,7 @@
 }
 
 .featureMax-description {
-    font-size: var(--text-size);
+    font-size: 1.1rem;
     color: #151515;
     line-height: 1.8;
     margin-bottom: 40px;
@@ -67,13 +57,14 @@
 
 .stat-value {
     color: black;
-    font-size: var(--text-size);
+    font-size: 1.1rem;
     font-weight: 800;
 }
 
 .stat-label {
     color: black;
-    font-size: calc(var(--text-size) - 2px);
+    font-size: 1.1rem;
+    margin-top: 4px;
 }
 
 @media (max-width: 992px) {

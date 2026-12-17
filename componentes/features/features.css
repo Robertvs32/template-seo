@@ -29,18 +29,18 @@
 }
 
 .feature-title {
-    font-size: clamp(1.9rem, 4vw, 2.3rem);
+    font-size: 1.5rem;
     background: black;
     background-clip: text;
     color: transparent;
-    margin: 15px 0 20px;
+    margin: 12px 0 20px;
     line-height: 1.1;
     font-weight: bold;
 }
 
 .feature-text {
     color: #d6d6d6;
-    font-size: clamp(1rem, 3.2vw, 1.15rem);
+    font-size: 1.1rem;
     line-height: 1.8;
     color: rgba(0, 0, 0, 0.818);
     margin-bottom: 35px;

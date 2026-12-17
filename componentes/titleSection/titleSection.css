@@ -8,8 +8,9 @@
     max-width: 1200px;
     margin-bottom: 20px;
 }
+
 .titleSection-title{
-    font-size: var(--title-size);
+    font-size: 2rem;
     color: black;
     background-clip: text;
     width: 100%;

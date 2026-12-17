@@ -7,21 +7,21 @@
 
 .footer-grid {
     display: grid;
-    grid-template-columns: 1.2fr 1fr 1fr 1fr;
+    grid-template-columns: 1.2fr 1fr 1fr;
     gap: 40px;
     padding-bottom: 60px;
 }
 
 .footer-logo {
     color: white;
-    font-size: 1.1rem;
+    font-size: 1rem;
     margin-bottom: 12px;
     font-weight: 800;
 }
 
 .footer-title {
     color: #fff;
-    font-size: 1.1rem;
+    font-size: 1rem;
     margin-bottom: 12px;
     position: relative;
 }

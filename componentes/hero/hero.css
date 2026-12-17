@@ -57,7 +57,7 @@
 }
 
 .hero-title {
-    font-size: var(--title-hero-size);
+    font-size: 4rem;
     font-weight: 800;
     margin-bottom: 16px;
     line-height: 1.2;
@@ -69,7 +69,7 @@
 }
 
 .hero-subtitle {
-    font-size: calc(var(--text-size) + 2px);
+    font-size: 1.2rem;
     margin-bottom: 40px;
     color: #e0e0e0;
     line-height: 1.6;
@@ -83,7 +83,7 @@
     border-radius: 8px;
     text-decoration: none;
     font-weight: 600;
-    font-size: var(--text-size);
+    font-size: 0.95rem;
     transition: all 0.4s ease;
     border: 2px solid rgba(252, 250, 250, 0.486);
 }
