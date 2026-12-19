@@ -4,7 +4,7 @@
         'tituloHero' => '',
         'textoHero' => '',
         'linkBtnHero' => '',
-        'txtBtnHero' => ''
+        'txtBtnHero' => '',
         'btn' => boolean,
         'justify-content' => '' OPCIONAL - PADRÃO LEFT
     ] 

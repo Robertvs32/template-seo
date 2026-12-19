@@ -2,8 +2,9 @@
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 80px;
-    align-items: center;
+    /* align-items: center; */
     max-width: 1200px;
+    margin: 0 auto;
 }
 
 .featureMax-img-container {
@@ -15,8 +16,8 @@
     max-width: 550px;
     object-fit: cover;
     border-radius: 20px;
-    box-shadow: 20px 20px 60px rgba(0,0,0,0.05);
-    height: 550px;
+    box-shadow: 20px 20px 60px rgba(202, 201, 201, 0.05);
+    height: 500px;
 }
 
 .img-badge {
@@ -31,7 +32,7 @@
 }
 
 .featureMax-subtitle {
-    font-size: 1.5rem;
+    font-size: 1.45rem;
     background: black;
     background-clip: text;
     color: transparent;
@@ -42,7 +43,7 @@
 .featureMax-description {
     font-size: 1.1rem;
     color: #151515;
-    line-height: 1.8;
+    line-height: 1.5;
     margin-bottom: 40px;
 }
 
@@ -50,20 +51,21 @@
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 20px;
-    border-top: 1px solid #111111;
+    border-top: 1px solid #aaaaaa;
     padding-top: 30px;
-    margin-bottom: 16   px;
+    margin-bottom: 24px;
 }
 
 .stat-value {
     color: black;
-    font-size: 1.1rem;
+    font-size: 1rem;
     font-weight: 800;
 }
 
 .stat-label {
     color: black;
-    font-size: 1.1rem;
+    font-size: 1.05rem;
+    margin-top: 4px;
     margin-top: 4px;
 }
 

@@ -6,11 +6,10 @@
     left: 0;
     width: 100%;
     z-index: 1000;
-    padding: 20px 0;
+    padding: 10px 0;
     background: transparent;
-    background: white;
+    background: rgb(0, 0, 0);
     transition: opacity 0.75s ease, padding 1s ease, display 0.75s ease;
-    height: 90px;
     display: flex;
     align-items: center;
     justify-content: space-around;
@@ -25,7 +24,7 @@
 }
 
 .logoHeaderScroll img{
-    width: 155px;
+    width: 80px;
 }
 
 .navHeaderScroll {
@@ -52,7 +51,7 @@
     font-size: 0.95rem;
     transition: background 0.5s ease;
     text-decoration: none;
-    background: rgb(3, 3, 3);
+    background: rgb(251, 251, 251);
     background-clip: text;
     -webkit-background-clip: text;
     position: relative
@@ -62,7 +61,7 @@
     content: "";
     left: 0;
     bottom: 0;
-    background: rgb(0, 0, 0);
+    background: rgb(242, 242, 242);
     height: 1px;
     position: absolute;
     width: 0;

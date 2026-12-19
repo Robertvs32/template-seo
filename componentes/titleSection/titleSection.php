@@ -1,10 +1,10 @@
 <!-- 
-[
-    'title' => '',
-    'desc' => '',
-    'title-color' => '',
-    'subtitle-color' => ''
-] 
+    [
+        'title' => '',
+        'desc' => '',
+        'title-color' => '',
+        'subtitle-color' => ''
+    ] 
 -->
 
 <?php 
@@ -15,7 +15,6 @@
             <h2 class="titleSection-title" 
                 style="
                     color: <?php echo $titleSection['title-color']?>; 
-                    border-bottom: 1px solid <?php echo $titleSection['title-color']?>
                 "
             >
                 <?php echo $titleSection['title']?>

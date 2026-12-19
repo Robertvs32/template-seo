@@ -2,26 +2,53 @@
 .titleSection{
     width: 100%;
     display: flex;
-    align-items: start;
-    justify-content: start;
+    align-items: center;
+    justify-content: center;
     flex-direction: column;
     max-width: 1200px;
     margin-bottom: 20px;
+    padding: 10px 0 10px 10px;
+    margin-bottom: 80px;
 }
+
 
 .titleSection-title{
     font-size: 2rem;
-    color: black;
-    background-clip: text;
-    width: 100%;
-    padding-bottom: 12px;
+    color: rgb(15, 15, 15);
+    text-transform: uppercase;
+    position: relative;
+}
+
+.titleSection-title::before{
+    content: "";
+    position: absolute;
+    width: 150px;
+    height: 1px;
+    background-color: black;
+    right: -200px;
+    top: 50%;
+}
+
+.titleSection-title::after{
+    content: "";
+    position: absolute;
+    width: 150px;
+    height: 1px;
+    background-color: black;
+    left: -200px;
+    top: 50%;
+}
+
+@media(max-width: 830px){
+    .titleSection-title::after, .titleSection-title::before{
+        display: none;
+    }
 }
 
 .titleSection-desc{
-    color: rgb(253, 253, 254);
-    font-size: var(--text-size);
-    text-align: center;
-    margin-top: 8px;
+    color: rgb(58, 58, 58);
+    font-size: 1rem;
+    margin-top: 18px;
 }
 
 @media(max-width: 768px){

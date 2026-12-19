@@ -13,7 +13,7 @@
 
 <?php 
 
-    function headerNav($arrayHeaderNavbar){
+    function header1($arrayHeaderNavbar){
         ob_start();?>
 
         <header class="headerScroll" id="headerScroll">

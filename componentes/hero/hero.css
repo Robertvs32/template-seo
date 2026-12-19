@@ -57,10 +57,10 @@
 }
 
 .hero-title {
-    font-size: 4rem;
+    font-size: 4.3rem;
     font-weight: 800;
     margin-bottom: 16px;
-    line-height: 1.2;
+    line-height: 1.15;
     background: white;
     /* line-height: 72px; */
     background-clip: text;
@@ -69,7 +69,7 @@
 }
 
 .hero-subtitle {
-    font-size: 1.2rem;
+    font-size: 1.15rem;
     margin-bottom: 40px;
     color: #e0e0e0;
     line-height: 1.6;
@@ -100,6 +100,10 @@
 }
 
 @media (max-width: 768px) {
+    .hero-title{
+        font-size: 2.7rem
+    }
+
     .hero-content { 
         /* text-align: center;  */
         margin: 0 auto; 
