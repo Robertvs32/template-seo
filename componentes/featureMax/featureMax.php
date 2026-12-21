@@ -7,6 +7,10 @@
     'subtitle' => '',
     'stats' => [
         ['label' => '', 'valor' => '']
+    ],
+    'cards' => [
+        'card1',
+        'card2'
     ]
 ] 
 -->
@@ -32,6 +36,14 @@
                             </div>
                         <?php endforeach; ?>
                     </div>
+
+                    <div class="cards">
+                        <?php foreach($featureMax['cards'] as $card):?>
+                            <span><?php echo $card?></span>
+                        <?php endforeach;?>
+
+                    </div>
+
                 </div>
             </div>
 

@@ -1,11 +1,18 @@
+<!-- 
+    [
+        'texto' => '',
+        'textoBtn' => ''
+    ]
+-->
+
 <?php 
-    function ctaFull(){
+    function ctaFull($dados){
         ob_start();?>
 
         <div class="ctaFull">
-            <span>Não troque o certo pelo duvidoso. Escolha <strong>LegiClima!</strong></span>
+            <span><?php echo $dados['texto']?></span>
 
-            <button>Entre em contato agora!</button>
+            <button><?php echo $dados['textoBtn']?></button>
         </div>
 
     <?php 

@@ -6,6 +6,7 @@
     position: relative;
     height: 420px;
     width: 100%;
+    margin: 0 auto;
 }
 
 .testimonial-section {
@@ -37,10 +38,10 @@
     border-radius: 8px;
 }
 
-.stars { color: #d4af37; font-size: 0.8rem; margin-bottom: 15px; }
+.stars { color: #d4af37; font-size: 0.9rem; margin-bottom: 15px; }
 
 .testimonial-text {
-    font-size: 1rem;
+    font-size: 0.9rem;
     line-height: 1.5;
     color: #555;
     margin-bottom: 20px;
@@ -52,7 +53,7 @@
 
 .user-meta img { width: 45px; height: 45px; border-radius: 50%; object-fit: cover; }
 
-.user-meta h4 { margin: 0; font-size: 0.95rem; color: #111; }
+.user-meta h4 { margin: 0; font-size: 0.85rem; color: #111; }
 
 .user-meta span { font-size: 0.8rem; color: #888; }
 
@@ -67,8 +68,3 @@
 
 .swiper-button-next:after, .swiper-button-prev:after { font-size: 10px !important; font-weight: bold; }
 
-@media(max-width: 500px){
-    .containerDepoimentos{
-        height: 42px;
-    }
-}

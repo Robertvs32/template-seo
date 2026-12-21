@@ -29,19 +29,19 @@
 }
 
 .feature-title {
-    font-size: 1.5rem;
+    font-size: 1.4rem;
     background: black;
     background-clip: text;
     color: transparent;
-    margin: 12px 0 20px;
+    margin: 8px 0 16px;
     line-height: 1.1;
     font-weight: bold;
 }
 
 .feature-text {
     color: #d6d6d6;
-    font-size: 1.1rem;
-    line-height: 1.8;
+    font-size: 0.95rem;
+    line-height: 1.5;
     color: rgba(0, 0, 0, 0.818);
     margin-bottom: 35px;
 }
@@ -59,7 +59,7 @@
     margin-bottom: 20px;
     padding-block: clamp(0.9rem, 0.9vw, 1rem);
     padding-inline: clamp(1rem, 0.9vw, 1.25rem);
-    font-size: calc(var(--text-size) - 2px);
+    font-size: 0.8rem;
     
 }
 

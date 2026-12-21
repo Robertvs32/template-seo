@@ -39,7 +39,7 @@
     position: absolute;
     width: 100%;
     height: 100%;
-    background: linear-gradient(to right, rgba(6, 1, 29, 0.973) 30%, rgba(29, 17, 0, 0.507) 100%);
+    background: linear-gradient(to right, rgba(93, 93, 94, 0.048) 30%, rgba(29, 17, 0, 0.507) 100%);
     z-index: 1;
 }
 
@@ -57,7 +57,7 @@
 }
 
 .hero-title {
-    font-size: 4.3rem;
+    font-size: 3.5rem;
     font-weight: 800;
     margin-bottom: 16px;
     line-height: 1.15;
@@ -69,7 +69,7 @@
 }
 
 .hero-subtitle {
-    font-size: 1.15rem;
+    font-size: 1.05rem;
     margin-bottom: 40px;
     color: #e0e0e0;
     line-height: 1.6;
@@ -83,7 +83,7 @@
     border-radius: 8px;
     text-decoration: none;
     font-weight: 600;
-    font-size: 0.95rem;
+    font-size: 0.85rem;
     transition: all 0.4s ease;
     border: 2px solid rgba(252, 250, 250, 0.486);
 }
@@ -101,12 +101,18 @@
 
 @media (max-width: 768px) {
     .hero-title{
-        font-size: 2.7rem
+        font-size: 2.5rem;
+        text-align: center;
+    }
+
+    .hero-subtitle {
+        font-size: 0.95rem;
     }
 
     .hero-content { 
         /* text-align: center;  */
         margin: 0 auto; 
+        text-align: center;
     }
     .hero-overlay {
         background: rgba(0,0,0,0.6);
@@ -116,8 +122,5 @@
     }
     .breadcrumb{
         justify-content: center;
-    }
-    .hero-section {
-        margin-bottom: 30px;
     }
 }

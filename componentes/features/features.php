@@ -1,17 +1,15 @@
 <!-- 
- 
-[
-    'titulo' => '',
-    'subtitulo' => '',
-    'texto' => '',
-    'imagem' => '',
-    'txtBotao' => '',
-    'path' => '',
-    'inverter' => '',
-    'btn' => '',
-    'tag' => ''
-]
-
+    [
+        'titulo' => '',
+        'subtitulo' => '',
+        'texto' => '',
+        'imagem' => '',
+        'txtBotao' => '',
+        'path' => '',
+        'inverter' => '',
+        'btn' => '',
+        'tag' => ''
+    ]
 -->
 
 <?php 
