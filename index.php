@@ -13,7 +13,9 @@
 <?php include('./componentes/gridFotos/gridFotos.php');?>
 <?php include('./componentes/sliderFotos/sliderFotos.php');?>
 <?php include('./componentes/gridIconText/gridIconText.php');?>
+<?php include('./componentes/whatsapp/whatsapp.php');?>
 <?php include('./componentes/infosLocal/infosLocal.php');?>
+<?php include('./componentes/footer/footer.php');?>
 
 <!DOCTYPE html>
 <html lang="pt-BR">
@@ -38,6 +40,8 @@
     <link rel="stylesheet" href="./componentes/featureMax/featureMax.css">
     <link rel="stylesheet" href="./componentes/features/features.css">
     <link rel="stylesheet" href="./componentes/header2/header2.css">
+    <link rel="stylesheet" href="./componentes/footer/footer.css">
+    <link rel="stylesheet" href="./componentes/whatsapp/whatsapp.css">
     <link rel="stylesheet" href="./componentes/mapaInteiro/mapaInteiro.css">
     <script src="./componentes/header2/header2.js" defer></script>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"/>
@@ -263,6 +267,28 @@
         'googleMapsLink' => '',
         'texto' => 'awdadwawd awdada dawd awdawdaw dawd aw dadawd awd awd ',
         'whatsapp' => ''
+    ])?>
+
+    <?php echo footer([
+        'nomeEmpresa' => "Irineu imóveis",
+        'textFooter' => "awad awdawda awdawd",
+        'telefones' => [
+            'Alex - (11) 94332-1122',
+            'Adriano - (11) 94432-2233'
+        ],
+        'email' => 'adwdawd@gmail.com',
+        'endereco' => 'awdawd n345',
+        'cnpj' => '001.223.232-23',
+        'navLinks' => [
+            ['nome' => 'awdawd', 'url' => ''],
+            ['nome' => 'beegerg', 'url' => ''],
+            ['nome' => 'ewfwg', 'url' => '']
+        ]
+    ])?>
+
+    <?php echo whatsapp([
+        'numero' => '11945835448',
+        'texto' => 'awdawd awdadw' 
     ])?>
 
 </body>
